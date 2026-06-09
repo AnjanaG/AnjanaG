@@ -14,7 +14,7 @@ Principal PM with 15 years building AI products at scale. I write specs and I sh
 | [search-quality-evaluator](https://github.com/AnjanaG/search-quality-evaluator) | Evaluates AI-generated answers across five dimensions: factual accuracy, source faithfulness, completeness, hallucination risk, confidence calibration | Perplexity, Google |
 | [Agentic-job-flow](https://github.com/AnjanaG/Agentic-job-flow) | Full-stack agent that matches your resume to job descriptions, researches hiring managers, and drafts outreach — built in Next.js with Claude | AI product roles |
 | [content-Agent](https://github.com/AnjanaG/content-Agent) | Python agent that curates reading from trusted sources, sends a daily email brief, and runs a brainstorm loop to help you turn a take into a LinkedIn post | Teams building agentic workflows |
-| [Renova](https://github.com/AnjanaG/Renova) | TypeScript app for managing home renovation projects — scoping, tracking, and vendor coordination | Product generalists |
+| [Renova](https://github.com/AnjanaG/Renova) | End-to-end kitchen remodel planner — upload a photo, get AI dimension analysis, design cabinets, see cost bands, match a contractor, export a PDF | Supabase, consumer product teams |
 
 ---
 
