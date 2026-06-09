@@ -26,7 +26,7 @@ Principal PM with 15 years building AI products at scale. I write specs and I sh
 
 **Amazon/AWS** — Built Command Center operational tooling used by 20,000+ support engineers.
 
-**Listo** — Founder. Field service management SaaS for Latino-owned businesses in the Bay Area. Built solo with Cursor, Claude Code, Supabase, Stripe, Twilio, Vercel, Railway. Live at [listoinc.com](https://listoinc.com).
+**Listo** — Founder. Field service management SaaS for small businesses. Built solo with Cursor, Claude Code, Supabase, Stripe, Twilio, Vercel, Railway. Live at [listoinc.com](https://listoinc.com).
 
 ---
 
