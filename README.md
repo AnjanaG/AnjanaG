@@ -2,7 +2,6 @@
 
 Principal PM with 15 years building AI products at scale. I write specs and I ship code. Most of what's here started as a real problem I was trying to solve.
 
-Currently interviewing for senior PM roles at AI-native companies. Building in public to show the work, not just talk about it.
 
 ---
 
